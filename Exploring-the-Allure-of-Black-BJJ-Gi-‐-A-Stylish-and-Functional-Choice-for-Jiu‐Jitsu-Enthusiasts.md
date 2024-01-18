@@ -1,6 +1,5 @@
 Brazilian Jiu-Jitsu (BJJ) is more than just a martial art; it's a way of life for many practitioners around the world. In recent years, the popularity of BJJ has surged, and along with it, the demand for high-quality and stylish training gear. Among the myriad choices in BJJ attire, the black BJJ gi stands out as a classic and sophisticated option that has captured the hearts of many practitioners. In this blog post, we'll delve into the world of [black bjj gi](https://bjiujitsu.com/black-bjj-gi/), exploring their allure, functionality, and the reasons behind their popularity.
 
-![bjj gi bravo](https://bjiujitsu.com/black-bjj-gi/)
 ## The Evolution of BJJ Gis:
 
 The traditional BJJ gi, also known as a kimono, has a rich history rooted in Japanese martial arts. Over time, as BJJ developed its own identity, the gi underwent several transformations. Initially, white and blue were the predominant colors for BJJ gis. However, as the sport evolved, so did the preferences of practitioners.
